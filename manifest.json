@@ -4,9 +4,9 @@
   "display": "standalone",
   "name": "Kawasaki, pinguinul săritor",
   "orientation": "any",
-  "scope": "/",
+  "scope": "./",
   "short_name": "Kawasaki",
-  "start_url": "/",
+  "start_url": "./",
   "theme_color": "#245477",
   "id": "Kawasaki",
   "description": "Un joc de aventură în zăpadă alături de Kawasaki, pinguinul săritor!"
