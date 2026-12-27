@@ -1,0 +1,27 @@
+{
+  "background_color": "#102f4a",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Kawasaki, pinguinul săritor",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Kawasaki",
+  "start_url": "/",
+  "theme_color": "#245477",
+  "id": "Kawasaki",
+  "description": "Un joc de aventură în zăpadă alături de Kawasaki, pinguinul săritor!"
+
+,
+"icons": [
+  {
+    "src": "icons/icon-192.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  },
+  {
+    "src": "icons/icon-512.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }
+]
+}
